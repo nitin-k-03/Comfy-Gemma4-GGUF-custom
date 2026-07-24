@@ -1,4 +1,5 @@
 # ComfyUI Gemma4 Vision Node
+#This is entirely AI generated
 
 Custom ComfyUI nodes for running the
 [HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP](https://huggingface.co/HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP)
