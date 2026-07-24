@@ -1,0 +1,6 @@
+# This node package talks to a llama.cpp `llama-server` process over HTTP,
+# instead of embedding llama-cpp-python. numpy and Pillow are already bundled
+# with ComfyUI, so in most installs there is nothing extra to install here.
+numpy
+Pillow
+huggingface_hub
